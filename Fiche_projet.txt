@@ -1,0 +1,47 @@
+Objectif envisagé: Un programme pour visualiser les figures en 3d :
+- Pouvoir représenter un objet en 3d
+- Pouvoir tourner l'objet
+- Pouvoir le déplacer
+Plus tard :
+- Permettre de créer des figures directement depuis l'interface
+
+Solutions possibles :
+- Idée principale : Utiliser pygame.
+
+1. Définir les points, puis les plans et enfin les figures
+2. Utiliser les relations trigonométriques pour transformer les coordonnées des points selon l'axe des x, y et z
+3. Trier les plans du plus loin au plus près pour superposer les plans (éviter les bugs d'affichage)
+4. Tourner la figure avec la souris avec dx et dy de la souris, mais aussi avec les flèches du clavier
+
+La suite : 
+
+1. Corriger la rotation de la figure : Utiliser atan2 pour obtenir la direction de mouvement et réduire la rotation x et y selon cette direction
+3. L'origine de rotation au curseur : changer les coordonnées des points au curseur avant la transformation des composants
+4. Utiliser un arbre BSP pour trier les faces
+
+Contrôle : 
+
+   Clavier :
+- `Flèche gauche/droite` : Tourner sur l'axe y.
+- `Flèche haut/bas` : Tourner sur l'axe x.
+- `Flèche début/fin` : Tourner sur l'axe z.
+   Souris :
+- Drag et click gauche pour tourner sur l'axe x et y.
+- Drag et click droit pour tourner sur l'axe z.
+- Drag et click milieu pour déplacer sur l'axe x et y.
+
+
+
+
+
+
+
+
+
+Limites :
+
+- Lorem
+
+Fin du projet : 12/01/2025 - 09/02/2025
+
+Conclusion : Une simulation basique mais qui necessite une réécriture complète qui prend en compte les probabilités de fission. Il y a plus d'éléments qui rentre en jeux lors de la fission nucléaire. Enfin, trouver un but à cette simulation
